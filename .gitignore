@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Env
+.env
+.env.local
+
+# IDE
+.idea/
+.vscode/
+
+# Tool artifacts (local only)
+graphify-out/
+.claude/
+
+# Alembic
+*.db
